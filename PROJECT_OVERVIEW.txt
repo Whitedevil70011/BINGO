@@ -1,0 +1,162 @@
+My project is called BinGo. It’s a waste-management app designed to encourage people to use dustbins and keep their surroundings clean.
+
+The main idea is simple: when a user throws waste in a dustbin, they upload a photo as proof. If the image passes verification which consists of a 4 step process that includes duplicate image detection, face verification, ai detection and object detection, they earn points and rewards. This makes cleanliness more engaging and rewarding.
+
+The app also helps users find nearby dustbins and allows them to add new ones, so it becomes easier for the community to locate them. To keep users active, we added features like leaderboards,personalised chatbot, daily quizzes, streaks, and missions.
+
+From a technical side, I built the frontend using React with Vite, the backend using Node.js and Express, and used MongoDB for the database. For image verification, we integrated a Python-based AI module.
+
+Overall, the goal of BinGo is to gamify cleanliness and create a positive impact on public hygiene
+
+
+Project and Tech Stack Interview Questions with Short Answers
+
+1. What is BinGo?
+BinGo is a waste-management app that rewards users for disposing waste properly.
+
+2. What problem does BinGo solve?
+It encourages clean behavior and helps users find dustbins easily.
+
+3. What is the core feature of the app?
+Selfie-based proof of waste disposal with rewards.
+
+4. Why did you build this project?
+To make cleanliness more engaging and useful through gamification.
+
+5. What is gamification in BinGo?
+It means using points, rewards, streaks, quizzes, and leaderboard rankings.
+
+6. What frontend framework did you use?
+React with Vite.
+
+7. Why did you use React?
+Because it is fast, component-based, and good for interactive user interfaces.
+
+8. Why did you use Vite?
+Because it provides a fast development server and quick builds.
+
+9. What styling approach is used in the app?
+CSS-based styling with modern UI components and animations.
+
+10. What backend framework did you use?
+Node.js with Express.
+
+11. Why did you use Node.js?
+Because it is lightweight, fast, and good for API-driven apps.
+
+12. Why did you use Express?
+Because it makes backend routing and request handling simple.
+
+13. What database did you use?
+MongoDB.
+
+14. Why did you choose MongoDB?
+Because the project needs flexible and scalable document storage.
+
+15. What is the role of Mongoose?
+It helps define schemas and interact with MongoDB easily.
+
+16. What AI or Python part is used?
+A Python-based image verification module.
+
+17. Why is image verification needed?
+To check whether the selfie proof is valid.
+
+18. What happens after verification passes?
+The user gets points or rewards.
+
+19. How do users find nearby dustbins?
+By using the dustbin map and location-based search.
+
+20. What is the purpose of adding a dustbin location?
+It helps other users discover nearby dustbins.
+
+21. What is the leaderboard used for?
+It shows top users based on total points.
+
+22. Why is the leaderboard useful?
+It creates competition and motivates users.
+
+23. What is the daily quiz feature?
+A short quiz that keeps users active and engaged.
+
+24. What are streak points?
+They reward users for continuous participation.
+
+25. What are missions in the app?
+Tasks or goals that users can complete for rewards.
+
+26. What is the chat feature for?
+It gives users a way to ask questions or get support.
+
+27. What is the rewards feature?
+It lets users redeem earned points for rewards.
+
+28. What is the main benefit of the rewards system?
+It makes eco-friendly actions feel valuable and motivating.
+
+29. How is user progress tracked?
+Through points, streaks, missions, and leaderboard rank.
+
+30. What is the purpose of the user dashboard?
+It shows personal progress and activity in one place.
+
+31. How does the app handle authentication?
+It uses Clerk for user authentication and identity.
+
+32. Why is authentication important?
+It protects user-specific actions and data.
+
+33. What are the main backend APIs used?
+APIs for rewards, leaderboard, dustbins, missions, and image analysis.
+
+34. Why is an API-based architecture useful?
+It keeps frontend and backend separate and easier to maintain.
+
+35. How do you manage geolocation in the app?
+By using the browser location API and geospatial database queries.
+
+36. What is the purpose of the dustbin map page?
+To visualize dustbins and help users find nearby ones.
+
+37. How do you prevent fake dustbin uploads?
+By validating image input and checking user actions.
+
+38. What is the role of likes and reports on dustbins?
+They help the community judge useful or problematic locations.
+
+39. How do you manage reward history?
+By storing redeemed rewards in the database.
+
+40. How does the app update points after redemption?
+It subtracts the required points from the user account.
+
+41. What is a key challenge in this project?
+Making image verification accurate and reliable.
+
+42. What is another challenge in this project?
+Keeping location data accurate and useful.
+
+43. How would you improve BinGo in the future?
+By adding better verification, maps, notifications, and analytics.
+
+44. How would you scale the backend?
+By optimizing APIs, indexing MongoDB, and separating services if needed.
+
+45. How would you test the app?
+By testing APIs, UI flows, verification, and reward logic.
+
+46. What makes BinGo different from a normal app?
+It combines cleanliness, rewards, location services, and gamification.
+
+47. What is the most important part of the tech stack?
+The combination of React, Node.js, MongoDB, and Python AI.
+
+48. What is the key strength of this architecture?
+It is flexible, modular, and easy to extend.
+
+49. How do all parts of the system work together?
+Frontend collects data, backend processes it, MongoDB stores it, and AI verifies it.
+
+50. How would you describe BinGo in one sentence?
+BinGo is a gamified waste-management platform that rewards users for cleaning responsibly and helping others find dustbins.

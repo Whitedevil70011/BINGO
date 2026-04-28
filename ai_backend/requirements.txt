@@ -1,0 +1,17 @@
+flask
+flask-cors
+transformers
+pillow
+requests
+imagehash
+pymongo
+opencv-python
+scipy
+scikit-image
+python-dotenv
+numpy
+torch
+deepface
+tensorflow==2.20.0
+tf-keras
+ultralytics
